@@ -6,4 +6,4 @@ Here you will find the class documentation of all provided libraries.
 
 This library defines all interfaces as well as other implementations 
 of the *Plexdata ASP.NET Core HTTP Abstraction*. The class documentation 
-is available under [Plexdata.AspNetCore.Http](PlexdataAspNetCoreHttp/Index).
+is available under [Plexdata.AspNetCore.Http](PlexdataAspNetCoreHttp.md).
